@@ -1,0 +1,6 @@
+interface:
+  display_name: "Сценарии Reels"
+  short_description: "Создаёт оригинальные сценарии в голосе автора"
+  default_prompt: "Use $write-reels-scripts to write an original 30-second Reels script in my confirmed brand voice."
+policy:
+  allow_implicit_invocation: true

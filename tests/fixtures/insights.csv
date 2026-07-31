@@ -1,0 +1,2 @@
+experiment_id,content_id,published_at,objective,audience_segment,content_pillar,topic,format,duration_seconds,hook_variant,hypothesis,reach,plays,average_watch_time_seconds,retention_3s_percent,completion_rate_percent,likes,comments,saves,shares,profile_visits,follows,cta_result,measurement_window_days,notes
+exp-fixture-001,ig-local-aaaaaaaaaaaa,2026-07-20T10:00:00+00:00,saves,занятые начинающие авторы,практические привычки,один вопрос,reel,15,A,конкретный микро-шаг повышает сохраняемость,1000,1200,,,,,5,,0,,,,7,synthetic fixture

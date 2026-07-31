@@ -1,0 +1,18 @@
+{
+  "content_id": "ig-web-synthetic-sampled",
+  "source": "browser",
+  "source_locator": "https://www.instagram.com/reel/synthetic-sampled/",
+  "media_type": "reel",
+  "published_at": "2026-07-01T10:00:00+00:00",
+  "duration_seconds": 30,
+  "caption_available": true,
+  "transcript_status": "partial",
+  "visual_review_status": "sampled",
+  "analysis_status": "partial",
+  "analysis_limitations": [
+    "Доступны только sampled frames и частичный transcript."
+  ],
+  "evidence_card": null,
+  "sha256": null,
+  "last_checked_at": "2026-07-29T00:00:00+00:00"
+}

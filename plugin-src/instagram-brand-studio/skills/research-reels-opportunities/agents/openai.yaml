@@ -1,0 +1,6 @@
+interface:
+  display_name: "Возможности для Reels"
+  short_description: "Исследует свежие темы и форматы Reels"
+  default_prompt: "Use $research-reels-opportunities to find current, original Reels opportunities for my audience."
+policy:
+  allow_implicit_invocation: true

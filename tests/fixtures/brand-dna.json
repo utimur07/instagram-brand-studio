@@ -1,0 +1,21 @@
+[
+  {
+    "claim": "Автор любит структурировать задачи",
+    "kind": "hypothesis",
+    "evidence_content_ids": ["ig-local-aaaaaaaaaaaa"],
+    "confidence": "low",
+    "owner_status": "unreviewed",
+    "updated_at": "2026-07-29T00:00:00+00:00"
+  },
+  {
+    "claim": "Автор регулярно объясняет через личные примеры",
+    "kind": "pattern",
+    "evidence_content_ids": [
+      "ig-local-bbbbbbbbbbbb",
+      "ig-local-cccccccccccc"
+    ],
+    "confidence": "medium",
+    "owner_status": "unreviewed",
+    "updated_at": "2026-07-29T00:00:00+00:00"
+  }
+]

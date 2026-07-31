@@ -1,0 +1,6 @@
+interface:
+  display_name: "Обучение по результатам"
+  short_description: "Связывает метрики с контент-гипотезами"
+  default_prompt: "Use $learn-from-content-results to analyze my Reels results and propose the next experiment."
+policy:
+  allow_implicit_invocation: true

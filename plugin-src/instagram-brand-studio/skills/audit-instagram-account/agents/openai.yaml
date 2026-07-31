@@ -1,0 +1,6 @@
+interface:
+  display_name: "Аудит Instagram-аккаунта"
+  short_description: "Проводит доказательный аудит профиля"
+  default_prompt: "Use $audit-instagram-account to audit my profile, content, Highlights, and available Insights."
+policy:
+  allow_implicit_invocation: true

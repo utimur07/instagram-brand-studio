@@ -1,0 +1,6 @@
+interface:
+  display_name: "Импорт контента Instagram"
+  short_description: "Индексирует экспорт и локальные материалы"
+  default_prompt: "Use $ingest-instagram-content to index my Instagram export and report coverage."
+policy:
+  allow_implicit_invocation: true
