@@ -1,0 +1,270 @@
+[
+  {
+    "source": "personal_information.json",
+    "label": "Имя",
+    "value": "Ульби Тимур",
+    "timestamp": 0
+  },
+  {
+    "source": "personal_information.json",
+    "label": "Биография",
+    "value": "О жизни, бизнесе и стиле\nEx IT тимлид\nСтрою премиальный бренд одежды @fattore_brand\nВеду YT/TG канал про IT (Ulbi TV 320k)\nАвтор IT сообщества Технари",
+    "timestamp": 0
+  },
+  {
+    "source": "personal_information.json",
+    "label": "Закрытый аккаунт",
+    "value": "False",
+    "timestamp": 0
+  },
+  {
+    "source": "personal_information.json",
+    "label": "Рекорды в пинг-понге со смайликами",
+    "value": "0",
+    "timestamp": 0
+  },
+  {
+    "source": "instagram_profile_information.json",
+    "label": "Код первой страны",
+    "value": "RU"
+  },
+  {
+    "source": "instagram_profile_information.json",
+    "label": "Последний выход",
+    "timestamp_value": 1591861524
+  },
+  {
+    "source": "instagram_profile_information.json",
+    "label": "Дата и время размещения первой истории",
+    "timestamp_value": 1490379428
+  },
+  {
+    "source": "instagram_profile_information.json",
+    "label": "Публиковал(-а) прямые эфиры",
+    "value": "Неверно"
+  },
+  {
+    "source": "instagram_profile_information.json",
+    "label": "Время размещения последней истории",
+    "timestamp_value": 1785000240
+  },
+  {
+    "source": "instagram_profile_information.json",
+    "label": "Время последнего обнуления счетчика на значке уведомлений нажатием на ваш профиль (устаревшая функция)",
+    "timestamp_value": 0
+  },
+  {
+    "source": "instagram_profile_information.json",
+    "label": "Время последнего обнуления счетчика на значке уведомлений нажатием на раздел Facebook в вашем профиле (устаревшая функция)",
+    "timestamp_value": 1512557272
+  },
+  {
+    "source": "instagram_profile_information.json",
+    "label": "Время размещения первой истории для близких друзей",
+    "timestamp_value": 0
+  },
+  {
+    "source": "instagram_profile_information.json",
+    "label": "У вас есть видео Reels в архиве?",
+    "value": "Верно"
+  },
+  {
+    "source": "business_objectives.json",
+    "label": "Бизнес-цели",
+    "values": [
+      "Охват",
+      "Сообщения"
+    ]
+  },
+  {
+    "source": "business_objectives.json",
+    "label": "Способы связи с компанией",
+    "values": [
+      "Сообщение в Direct",
+      "Комментарии к публикации"
+    ]
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Изменено",
+    "value": "Profile Name",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Предыдущее значение",
+    "value": "Тимур",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Новое значение",
+    "value": "Ульби Тимур",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Дата изменения",
+    "timestamp": 1746787819
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Изменено",
+    "value": "Profile Bio Text",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Предыдущее значение",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Новое значение",
+    "value": "О жизни, бизнесе и стиле\nСтрою бренд обежды @fattore_brand\nВеду YT/TG канал про IT ( Ulbi TV 350k )",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Дата изменения",
+    "timestamp": 1746787830
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Изменено",
+    "value": "Profile Bio Text",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Предыдущее значение",
+    "value": "О жизни, бизнесе и стиле\nСтрою бренд обежды @fattore_brand\nВеду YT/TG канал про IT ( Ulbi TV 350k )",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Новое значение",
+    "value": "О жизни, бизнесе и стиле\n⠀\nСтрою бренд обежды @fattore_brand\nВеду YT/TG канал про IT ( Ulbi TV 350k )",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Дата изменения",
+    "timestamp": 1746788071
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Изменено",
+    "value": "Profile Bio Text",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Предыдущее значение",
+    "value": "О жизни, бизнесе и стиле\n⠀\nСтрою бренд обежды @fattore_brand\nВеду YT/TG канал про IT ( Ulbi TV 350k )",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Новое значение",
+    "value": "О жизни, бизнесе и стиле\n⠀\nСтрою бренд одежды @fattore_brand\nВеду YT/TG канал про IT ( Ulbi TV 350k )",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Дата изменения",
+    "timestamp": 1746817906
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Изменено",
+    "value": "Profile Bio Text",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Предыдущее значение",
+    "value": "О жизни, бизнесе и стиле\n⠀\nСтрою бренд одежды @fattore_brand\nВеду YT/TG канал про IT ( Ulbi TV 350k )",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Новое значение",
+    "value": "О жизни, бизнесе и стиле\n⠀\nСтрою бренд одежды @fattore_brand\nВеду YT/TG канал про IT ( Ulbi TV 320k )",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Дата изменения",
+    "timestamp": 1746968411
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Изменено",
+    "value": "Profile Bio Text",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Предыдущее значение",
+    "value": "О жизни, бизнесе и стиле\n⠀\nСтрою бренд одежды @fattore_brand\nВеду YT/TG канал про IT ( Ulbi TV 320k )",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Новое значение",
+    "value": "О жизни, бизнесе и стиле\nEx IT тимлид\nСтрою бренд одежды @fattore_brand\nВеду YT/TG канал про IT ( Ulbi TV 320k )",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Дата изменения",
+    "timestamp": 1752871084
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Изменено",
+    "value": "Profile Bio Text",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Предыдущее значение",
+    "value": "О жизни, бизнесе и стиле\nEx IT тимлид\nСтрою бренд одежды @fattore_brand\nВеду YT/TG канал про IT ( Ulbi TV 320k )",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Новое значение",
+    "value": "О жизни, бизнесе и стиле\nEx IT тимлид\nСтрою премиальный бренд одежды @fattore_brand\nВеду YT/TG канал про IT ( Ulbi TV 320k )",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Дата изменения",
+    "timestamp": 1755605805
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Изменено",
+    "value": "Profile Bio Text",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Предыдущее значение",
+    "value": "О жизни, бизнесе и стиле\nEx IT тимлид\nСтрою премиальный бренд одежды @fattore_brand\nВеду YT/TG канал про IT ( Ulbi TV 320k )",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Новое значение",
+    "value": "О жизни, бизнесе и стиле\nEx IT тимлид\nСтрою премиальный бренд одежды @fattore_brand\nВеду YT/TG канал про IT (Ulbi TV 320k)\nАвтор IT сообщества Технари",
+    "timestamp": 0
+  },
+  {
+    "source": "profile_changes.json",
+    "label": "Дата изменения",
+    "timestamp": 1783945685
+  }
+]

@@ -1,0 +1,548 @@
+[
+  {
+    "source": "audience_insights.json",
+    "label": "Диапазон дат",
+    "value": "Apr 30 - Jul 28",
+    "timestamp": 0
+  },
+  {
+    "source": "audience_insights.json",
+    "label": "Подписчики",
+    "value": "6,986",
+    "timestamp": 0
+  },
+  {
+    "source": "audience_insights.json",
+    "label": "Изменение числа подписчиков",
+    "value": "+2.1% vs Jan 30 - Apr 29",
+    "timestamp": 0
+  },
+  {
+    "source": "audience_insights.json",
+    "label": "Подписки",
+    "value": "839",
+    "timestamp": 0
+  },
+  {
+    "source": "audience_insights.json",
+    "label": "Отмены подписки",
+    "value": "695",
+    "timestamp": 0
+  },
+  {
+    "source": "audience_insights.json",
+    "label": "Общее число подписчиков",
+    "value": "144",
+    "timestamp": 0
+  },
+  {
+    "source": "audience_insights.json",
+    "label": "Процентное соотношение подписчиков с разбивкой по городу нахождения",
+    "value": "Rozhdestveno: 11.7%, Moscow: 8.3%, Novaya Usman: 5.7%, Saint Petersburg: 3.7%, Nalchik: 1.7%",
+    "timestamp": 0
+  },
+  {
+    "source": "audience_insights.json",
+    "label": "Процентное соотношение подписчиков с разбивкой по стране нахождения",
+    "value": "Russia: 64.4%, Kazakhstan: 5.6%, Uzbekistan: 5.4%, Ukraine: 3.2%, Belarus: 3.1%",
+    "timestamp": 0
+  },
+  {
+    "source": "audience_insights.json",
+    "label": "Процентное соотношение подписчиков-мужчин с разбивкой по возрасту",
+    "value": "13-17: 0.6%, 18-24: 29.3%, 25-34: 53.8%, 35-44: 12.4%, 45-54: 2.3%, 55-64: 0.6%, 65+: 0.7%",
+    "timestamp": 0
+  },
+  {
+    "source": "audience_insights.json",
+    "label": "Процентное соотношение подписчиков-женщин с разбивкой по возрасту",
+    "value": "13-17: 0.8%, 18-24: 24.1%, 25-34: 49.6%, 35-44: 16%, 45-54: 6.5%, 55-64: 1.8%, 65+: 0.9%",
+    "timestamp": 0
+  },
+  {
+    "source": "audience_insights.json",
+    "label": "Процентное соотношение подписчиков-мужчин",
+    "value": "76.7%",
+    "timestamp": 0
+  },
+  {
+    "source": "audience_insights.json",
+    "label": "Процентное соотношение подписчиков-женщин",
+    "value": "23.2%",
+    "timestamp": 0
+  },
+  {
+    "source": "audience_insights.json",
+    "label": "Действия подписчиков в понедельник",
+    "value": "5,533",
+    "timestamp": 0
+  },
+  {
+    "source": "audience_insights.json",
+    "label": "Действия подписчиков во вторник",
+    "value": "5,528",
+    "timestamp": 0
+  },
+  {
+    "source": "audience_insights.json",
+    "label": "Действия подписчиков в среду",
+    "value": "5,524",
+    "timestamp": 0
+  },
+  {
+    "source": "audience_insights.json",
+    "label": "Действия подписчиков в четверг",
+    "value": "5,524",
+    "timestamp": 0
+  },
+  {
+    "source": "audience_insights.json",
+    "label": "Действия подписчиков в пятницу",
+    "value": "5,512",
+    "timestamp": 0
+  },
+  {
+    "source": "audience_insights.json",
+    "label": "Действия подписчиков в субботу",
+    "value": "5,568",
+    "timestamp": 0
+  },
+  {
+    "source": "audience_insights.json",
+    "label": "Действия подписчиков в воскресенье",
+    "value": "5,564",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Диапазон дат",
+    "value": "Apr 30 - Jul 28",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Взаимодействия с контентом",
+    "value": "35,830",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Изменение числа взаимодействий с контентом",
+    "value": "+147% vs Jan 30 - Apr 29",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Взаимодействия с публикацией",
+    "value": "1,024",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Изменение числа взаимодействий с публикациями",
+    "value": "+196% vs Jan 30 - Apr 29",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Отметки \"Нравится\" публикаций",
+    "value": "781",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Комментарии к публикациям",
+    "value": "43",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Репосты публикаций",
+    "value": "55",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Сохранения публикаций",
+    "value": "86",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Взаимодействия с историей",
+    "value": "3,192",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Изменение числа взаимодействий с историями",
+    "value": "+213% vs Jan 30 - Apr 29",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Ответы на истории",
+    "value": "611",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Репосты историй",
+    "value": "123",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Взаимодействия с видео",
+    "value": "0",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Изменение числа взаимодействий с видео",
+    "value": "0% vs Jan 30 - Apr 29",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Взаимодействия Reels",
+    "value": "31,614",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Изменение числа взаимодействий с видео Reels",
+    "value": "+140% vs Jan 30 - Apr 29",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Отметки \"Нравится\" видео Reels",
+    "value": "19,077",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Комментарии к видео Reels",
+    "value": "338",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Репосты видео Reels",
+    "value": "3,546",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Сохранения видео Reels",
+    "value": "4,465",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Взаимодействия с прямым эфиром",
+    "value": "0",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Изменение числа взаимодействий с прямым эфиром",
+    "value": "0% vs Jan 30 - Apr 29",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Вовлеченные аккаунты",
+    "value": "20,696",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Изменение числа вовлеченных аккаунтов",
+    "value": "+127% vs Jan 30 - Apr 29",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "Вовлеченные аккаунты по типу подписки",
+    "value": "Followers: 6.8%, Non-followers: 93.2%",
+    "timestamp": 0
+  },
+  {
+    "source": "content_interactions.json",
+    "label": "По сравнению с предыдущим периодом вам удалось привлечь на delta % больше аккаунтов, которые не были на вас подписаны",
+    "value": "+127% vs Jan 30 - Apr 29",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Время начала",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Продолжительность",
+    "value": "0",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Охваченные аккаунты",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Наибольшее число одновременных зрителей",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Комментарии",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Поделились",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Время начала",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Продолжительность",
+    "value": "0",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Охваченные аккаунты",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Наибольшее число одновременных зрителей",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Комментарии",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Поделились",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Время начала",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Продолжительность",
+    "value": "0",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Охваченные аккаунты",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Наибольшее число одновременных зрителей",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Комментарии",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Поделились",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Время начала",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Продолжительность",
+    "value": "0",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Охваченные аккаунты",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Наибольшее число одновременных зрителей",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Комментарии",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Поделились",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Время начала",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Продолжительность",
+    "value": "0",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Охваченные аккаунты",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Наибольшее число одновременных зрителей",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Комментарии",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Поделились",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Время начала",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Продолжительность",
+    "value": "0",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Охваченные аккаунты",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Наибольшее число одновременных зрителей",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Комментарии",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "live_videos.json",
+    "label": "Поделились",
+    "value": "--",
+    "timestamp": 0
+  },
+  {
+    "source": "profiles_reached.json",
+    "label": "Диапазон дат",
+    "value": "Apr 30 - Jul 28",
+    "timestamp": 0
+  },
+  {
+    "source": "profiles_reached.json",
+    "label": "Охваченные аккаунты",
+    "value": "325316",
+    "timestamp": 0
+  },
+  {
+    "source": "profiles_reached.json",
+    "label": "Изменение охвата аккаунтов",
+    "value": "+133% vs Jan 30 - Apr 29",
+    "timestamp": 0
+  },
+  {
+    "source": "profiles_reached.json",
+    "label": "Подписчики",
+    "value": "1.7%",
+    "timestamp": 0
+  },
+  {
+    "source": "profiles_reached.json",
+    "label": "Неподписчики",
+    "value": "98.3%",
+    "timestamp": 0
+  },
+  {
+    "source": "profiles_reached.json",
+    "label": "Изменения числа не подписчиков",
+    "value": "You reached +136% more accounts that weren't following you compared to Jan 30 - Apr 29.",
+    "timestamp": 0
+  },
+  {
+    "source": "profiles_reached.json",
+    "label": "Показы",
+    "value": "676,600",
+    "timestamp": 0
+  },
+  {
+    "source": "profiles_reached.json",
+    "label": "Изменение числа показов",
+    "value": "+180%",
+    "timestamp": 0
+  },
+  {
+    "source": "profiles_reached.json",
+    "label": "Посещения профиля",
+    "value": "13,717",
+    "timestamp": 0
+  },
+  {
+    "source": "profiles_reached.json",
+    "label": "Изменение числа посещений профиля",
+    "value": "+55.1%",
+    "timestamp": 0
+  }
+]
